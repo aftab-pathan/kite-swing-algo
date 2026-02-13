@@ -1,0 +1,30 @@
+{
+  "name": "kite-swing-algo",
+  "version": "1.0.0",
+  "description": "Swing Trading Algo Bot using Zerodha Kite Connect",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "ts-node src/index.ts",
+    "scan": "ts-node src/jobs/runScanner.ts",
+    "trade": "ts-node src/jobs/runTrader.ts",
+    "login": "ts-node src/kite/login.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [],
+  "author": "Aftab",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.8",
+    "better-sqlite3": "^9.4.5",
+    "dotenv": "^16.4.5",
+    "kiteconnect": "^4.1.0",
+    "node-cron": "^3.0.3",
+    "technicalindicators": "^3.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.30",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.5"
+  }
+}
